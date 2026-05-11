@@ -1,0 +1,1 @@
+# This repository contains the projects/assignments I make during the cohort.
